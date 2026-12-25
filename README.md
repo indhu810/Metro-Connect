@@ -69,6 +69,7 @@ User Input → Java Application (Core Java + OOP) → JDBC Connection → SQL Qu
 
 - LinkedIn: https://www.linkedin.com/in/indhu-k-278530346
 - GitHub: https://github.com/indhu810
+- Portfolio: https://indhu810.github.io/
 
 ---
 
